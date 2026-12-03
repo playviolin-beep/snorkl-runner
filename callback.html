@@ -24,7 +24,7 @@
     target = j.r || '';
   } catch (e) { }
   // 앱스스크립트 웹 앱 주소로만 넘긴다(다른 곳으로 보내는 통로가 되지 않게)
-  if (!/^https:\/\/script\.google\.com\/(a\/macros\/[a-z0-9.-]+|macros)\/s\/[A-Za-z0-9_-]+\/(exec|dev)$/.test(target)) {
+  if (!/^https:\/\/script\.google\.com\/(a\/macros\/[a-z0-9.-]+|a\/[a-z0-9.-]+\/macros|macros)\/s\/[A-Za-z0-9_-]+\/(exec|dev)$/.test(target)) {
     msg.textContent = '돌려보낼 시트 주소가 올바르지 않습니다. 시트에서 로그인을 다시 시작해 주세요.';
     return;
   }
